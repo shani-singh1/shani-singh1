@@ -4,7 +4,7 @@ i build autonomous AI systems end-to-end. all-in on **[Propab](https://propabai.
 
 our first product, **pab**, takes any research objective and runs for days, testing thousands of ideas and experiments. it's live right now, go try it.
 
-> the open-source propab repo is stale. the live architecture is at propabai.com.
+> the open-source propab repo is stale (propab-oss). the live architecture is at propabai.com
 
 ---
 
